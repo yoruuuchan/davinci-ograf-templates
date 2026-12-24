@@ -1,14 +1,16 @@
 # DaVinci Resolve OGraf 模板库
 
-> 118 张动态图文卡，导入达芬奇就能改字、改色、改字体。
+> 119 张动态图文卡，导入达芬奇就能改字、改色、改字体。
 
 给 DaVinci Resolve 21 用的 [OGraf](https://ograf.ebu.io) 图形模板：标题、文字动效、图表、界面标注、转场都有。媒体池导入即用，不装插件，字体随包。全部改编自开源项目 [video-shotcraft](https://github.com/Vincentwei1021/video-shotcraft) 的镜头卡。
 
-118 ready-to-use OGraf motion-graphics templates for DaVinci Resolve 21: titles, kinetic type, charts, UI callouts and transitions. Import a card's `.ograf.json`, then edit text, colours and fonts in the Inspector. Field labels are in Chinese.
+119 ready-to-use OGraf motion-graphics templates for DaVinci Resolve 21. Import a card's `.ograf.json`, then edit text, colours and fonts in the Inspector. Field labels are in Chinese.
 
 ![九张卡的拼贴预览](previews/hero.jpg)
 
-**第一次用先下入门包：** [ograf-starter（12 张，55 MB，解压即用）](https://github.com/yoruuuchan/davinci-ograf-templates/releases/latest)。想要全部 118 张：[ograf-templates-all（15 MB）](https://github.com/yoruuuchan/davinci-ograf-templates/releases/latest)。免费开源（[Apache License 2.0](LICENSE)），需要达芬奇 21 或更新。
+第一次用可以先下 [12 张入门包](https://github.com/yoruuuchan/davinci-ograf-templates/releases/download/v1.1.0/ograf-starter-v1.1.0.zip)，也可以直接下 [119 张全库包](https://github.com/yoruuuchan/davinci-ograf-templates/releases/download/v1.1.0/ograf-templates-all-v1.1.0.7z)。免费开源（[Apache License 2.0](LICENSE)），需要达芬奇 21 或更新。
+
+**已经有 v1.0.0 全库包？** 只要[单独下载三窗飞行终端](https://github.com/yoruuuchan/davinci-ograf-templates/releases/download/v1.1.0/ograf-terminal-3d-v1.1.0.zip)就齐了。原来的 118 张保持不变，旧工程里的文件不用替换。[看新卡动图](#terminal-3d)
 
 **目录：** [上手](#上手) · [不知道选哪张](#不知道选哪张) · [在达芬奇里改](#在达芬奇里改) · [动起来看看](#动起来看看) · [分类浏览](#分类浏览) · [验收与兼容](#验收与兼容) · [常见问题](#常见问题) · [已知限制](#已知限制) · [目录结构](#目录结构) · [来源与许可](#来源与许可)
 
@@ -47,15 +49,16 @@
 | 下载 | 内容 | 大小 |
 |---|---|---|
 | `ograf-starter` .zip | 12 张，七类各至少一张 | 55 MB，解压就能用 |
-| `ograf-templates-all` .7z | 全部 118 张 | 15 MB，解压后约 600 MB |
+| `ograf-templates-all` .7z | 全部 119 张 | 15 MB，解压后约 600 MB |
+| `ograf-terminal-3d` .zip | v1.1.0 新增的三窗飞行终端 | 4.9 MB，解压即用 |
 
 全库包反而更小：每张卡各带一份字体，同样的字体重复了上百遍，.7z 能把重复压掉，.zip 不能。Windows 11（23H2 起）自带 .7z 解压，其他系统用 [7-Zip](https://www.7-zip.org)，或者直接用入门包。
 
-同一个图形可以多次拖到时间线，每个实例改各自的字段。片段剪多长都行：入场和出场贴着片段首尾，画面只取决于播放头位置，往回拖、重复渲染都是同一帧。
+同一个图形可以多次拖到时间线，每个实例改各自的字段。入场和出场贴着片段首尾。多步骤的卡要留够时间，片段太短会提前出场。画面只取决于播放头位置，往回拖、重复渲染都是同一帧。
 
 ## 不知道选哪张
 
-按你要做的效果挑，点名字直接跳到图鉴里的那张卡。全部 118 张都带缩略图和说明。
+按你要做的效果挑，点名字直接跳到图鉴里的那张卡。全部 119 张都带缩略图和说明。
 
 | 我要做 | 先试这几张 |
 |---|---|
@@ -63,6 +66,7 @@
 | 成绩、数据、结果展示 | [点阵聚成数字](CATALOG.md#chart-live-moves-dot-swarm) · [三表甩针自检](CATALOG.md#gauge-readout-moves-needle) · [柱阵错峰脉冲](CATALOG.md#value-stagger-gradient) |
 | 步骤、清单、条目 | [列表逐项入场](CATALOG.md#list-reveal) · [逐拍换词换色](CATALOG.md#beat-step-list-theme-cycle) · [内容行嵌入](CATALOG.md#row-embed) |
 | 软件演示、圈注讲解 | [协作光标游走](CATALOG.md#collab-cursor-moves) · [扫描线逐块标注](CATALOG.md#scanline-annotate-focus) · [前后对比拉杆](CATALOG.md#before-after-slider-scrub) |
+| 命令行演示、工作流程 | [三窗飞行终端](CATALOG.md#terminal-3d) · [三维章节漫游](CATALOG.md#basic-3d-scene) |
 | 图片、作品、相册 | [3D 环形画廊](CATALOG.md#carousel-3d) · [牌堆发卡满板](CATALOG.md#deck-deal-flyin) · [瀑布墙滚动](CATALOG.md#page-waterfall-wall) |
 | 镜头之间的转场 | [字腔穿越转场](CATALOG.md#transition-travel) · [墨渗揭示转场](CATALOG.md#print-texture-transitions) · [乱码轮播状态](CATALOG.md#glitch-cycle) |
 | 纯文字入场 | [打字机改口](CATALOG.md#typewriter-moves) · [渐变扫光大字](CATALOG.md#gradient-word-sweep) · [空心字点亮](CATALOG.md#outline-word-fill) |
@@ -77,9 +81,9 @@
 |:--:|:--:|:--:|
 | ![默认](previews/resolve/variant-a.jpg) | ![改文案和配色](previews/resolve/variant-b.jpg) | ![换成楷体](previews/resolve/variant-c.jpg) |
 
-达芬奇 21.1.2 检查器里长这样（实拍）。marker 卡的「背景」是整库唯一的下拉字段：
+这张截图来自达芬奇 21.1.2，展示了早期版本的马克笔下划线标题。当前版本用「透明背景」勾选框切换背景。
 
-<img src="previews/resolve/select-field.png" width="340" alt="marker 卡的「背景」下拉">
+<img src="previews/resolve/select-field.png" width="340" alt="旧版马克笔下划线标题在达芬奇检查器中的字段示例">
 
 常见字段：
 
@@ -88,7 +92,7 @@
 | 标题、强调词、数字、小字 | 卡片正文；强调词自动换成强调色，英文强调词转斜体 |
 | 文字颜色、强调色、纸面色／背景色、卡片色 | 按品牌或主题改配色 |
 | 字体预设、字体、字号、小字倍率 | 换字体风格；小字倍率统一缩放眉题、副标这类辅助信息 |
-| 透明背景 | 去掉底色，叠加在实拍素材上（107 张有这个开关） |
+| 透明背景 | 去掉底色，叠加在实拍素材上（108 张有这个开关） |
 | 卡片、眉题、数据组、脚注 | 图表与结构化卡片的内容，一行一项 |
 
 每张卡的字段不完全相同，[图鉴](CATALOG.md)里标了每张卡的字段数，具体以检查器显示为准。
@@ -101,7 +105,7 @@
 
 ### 换字体
 
-- **字体预设**（97 张卡有）：内置、微软雅黑、宋体、楷体、仿宋、黑体、等线、思源宋体。「内置」用随包字体，其余用系统里装的同名字体；前六个是 Windows 自带的，思源宋体要自己装。
+- **字体预设**在 98 张卡里可选。「内置」用随包字体。微软雅黑、宋体、楷体、仿宋、黑体、等线是 Windows 自带字体，思源宋体要自己装。
 - **字体**：填任意已安装的字体名，填了就以它为准。
 - **字体没装**：把字体文件放进这张卡的 `fonts` 文件夹，填 `fonts/文件名.ttf`。直接填 `C:\Windows\Fonts\...` 这种系统路径在达芬奇里不生效。
 
@@ -133,6 +137,21 @@
 </table>
 
 这十张加上 `brace-expand` 和 `list-reveal` 就是入门包的内容。
+
+<a id="terminal-3d"></a>
+
+### v1.1.0 新增 · 三窗飞行终端
+
+[![镜头依次飞过准备、渲染和导出三个窗口](previews/showcase/terminal-3d.gif)](templates/cards-scenes/terminal-3d)
+
+在检查器的「窗口内容」里一行写一站，按 `标题｜命令｜结果一｜结果二` 分隔。命令只作动画展示。把下面两行粘进去，把片段剪到 5.5 秒，就能演示从检查素材到交付成片的过程。
+
+```text
+准备｜检查素材｜12 段视频已就绪｜2 条音轨已就绪
+导出｜生成成片｜编码完成｜*预告片.mp4
+```
+
+每站最多 6 行结果，行首加 `*` 可以突出显示。「第二窗进度」填 0 就能关掉进度条。默认 3 站用 8.5 秒，每增减一站，把时间线上的片段加长或缩短 3 秒，最多 6 站。
 
 ## 分类浏览
 
@@ -168,9 +187,9 @@
 
 ![界面与交互](previews/categories/ui.jpg)
 
-### 卡片与场景 · 28 张
+### 卡片与场景 · 29 张
 
-轮播、发牌、照片墙、俯拍桌面和 3D 场景这类画面主体卡。[看这 28 张的说明](CATALOG.md#cards-scenes)
+轮播、发牌、照片墙、俯拍桌面和 3D 场景这类画面主体卡。[看这 29 张的说明](CATALOG.md#cards-scenes)
 
 ![卡片与场景](previews/categories/cards-scenes.jpg)
 
@@ -180,18 +199,20 @@
 
 ![转场与光效](previews/categories/transitions.jpg)
 
-缩略图有两个来源：68 张是达芬奇 21.1.1 里的取帧；另外 50 张是用模板包离屏重渲的，其中带图片位的卡填了示例图，不带背景的叠加层卡垫了演示底。
+68 张缩略图取自达芬奇 21.1.1，另外 51 张用模板包离屏渲染。其中带图片位的卡填了示例图，不带背景的叠加层卡垫了演示底。
 
 ## 验收与兼容
 
 - **自动验收。** 2026-11-17 对 117 张卡逐张跑了 11 项机器检查，0 失败：同一时间点重复渲染逐帧一致、入场确实在动、片段前后隐藏、结束后隐藏、默认文案不出框、用的是随包字体、无报错、无 NaN、透明背景四角透明、1080×1920 竖屏不出框、超长文案变体。此后有两处改动（一张卡重做动效、字体预设由滑杆改成下拉），重新构建后抽查通过。手写的 `marker-underline-title` 不在这 117 张里，单独测过。
-- **清单校验。** 118 份 `.ograf.json` 全部通过 OGraf 官方 JSON Schema 校验。
-- **达芬奇里。** 21.1.1 上全部卡片导入成功并逐张取帧；21.1.2 上抽查通过。
+- 119 份 `.ograf.json` 全部通过 OGraf 官方 JSON Schema 校验。
+- v1.0.0 的 118 张卡在达芬奇 21.1.1 上逐张导入取帧，21.1.2 上抽查通过。
+- 新卡 `terminal-3d` 通过 24 项离屏检查，覆盖 25、30、60 fps，横竖屏、4K、字体、透明背景和长命令等场景。
+- 在 Windows 版 DaVinci Resolve Studio 21.1.2 中导入新卡后，默认片段为 255 帧（30 fps，8.5 秒）。用脚本首次导出静帧时遇到一次黑帧。新建工程、等模板加载后复测，三个站点共 7 次取帧均正常，回到同一帧时画面一致。
 
 | 环境 | 状态 |
 |---|---|
-| DaVinci Resolve Studio 21.1.1，Windows | 全库导入通过；下拉字段在这个版本里显示成文本框，手打选项名（比如「楷体」）即可 |
-| DaVinci Resolve Studio 21.1.2，Windows | 抽查通过；下拉字段是真下拉 |
+| DaVinci Resolve Studio 21.1.1，Windows | v1.0.0 的 118 张导入通过。下拉字段显示成文本框，手打选项名（比如「楷体」）即可 |
+| DaVinci Resolve Studio 21.1.2，Windows | 旧卡抽查及新卡导入、取帧复测通过。下拉字段可直接选择 |
 | 更高的 21.x | 没有逐一验证 |
 | macOS、Linux | 没测过，见下方已知限制 |
 | 免费版达芬奇 | 没测过 |
@@ -223,7 +244,7 @@ templates/<分类>/<模板名>/
   fonts/                字体切片和字体许可证
   NOTICE.md             来源、改了什么、打包进来的第三方内容
   LICENSE-*.txt         上游许可证全文
-CATALOG.md              118 张卡的图鉴
+CATALOG.md              119 张卡的图鉴
 previews/               本页和图鉴用的图
 ```
 
@@ -233,7 +254,8 @@ previews/               本页和图鉴用的图
 
 **本仓库以 [Apache License 2.0](LICENSE) 发布。**
 
-- 全部卡片改编自 [video-shotcraft](https://github.com/Vincentwei1021/video-shotcraft)（Vincentwei1021，Apache-2.0）的镜头卡，从 Remotion 合成改写为 OGraf v1 图形，对齐的上游版本是 `1266a3e`（2026-10-30）。每张卡的 `NOTICE.md` 写明了对应的上游文件和改动，并附上游许可证全文
+- 全部卡片改编自 [video-shotcraft](https://github.com/Vincentwei1021/video-shotcraft)（Vincentwei1021，Apache-2.0）的镜头卡，从 Remotion 合成改写为 OGraf v1 图形。每张卡的 `NOTICE.md` 记录实际改编的源文件、版本和改动，包内附上游许可证全文。
+- v1.1.0 对齐 [`91678a4`（2026-12-23）](https://github.com/Vincentwei1021/video-shotcraft/tree/91678a4e27c034be1143b043f92bb5b7b56951ed/demos)，补上此前未收录的 [`terminal-3d`](https://github.com/Vincentwei1021/video-shotcraft/blob/91678a4e27c034be1143b043f92bb5b7b56951ed/demos/camera/terminal-3d/Terminal3D.tsx)。与 [`1266a3e`（2026-10-30）](https://github.com/Vincentwei1021/video-shotcraft/compare/1266a3ec4831289c4d893d42dd5102723658039a...91678a4e27c034be1143b043f92bb5b7b56951ed) 相比，镜头卡源码、共享组件、配方和图库清单都没有变化，原有 118 张沿用各自的改编记录。
 - 字体为 Noto Serif SC、Noto Sans SC、JetBrains Mono，SIL Open Font License 1.1，许可证在各卡的 `fonts` 目录
 - 打包进图形的运行时是 React、React DOM、scheduler，MIT License
 - `marker-underline-title` 的时间调度写法参考了 Novaire 的 [sticker-graphics-free](https://github.com/NovaireGroup/sticker-graphics-free)（MIT License），许可证随卡

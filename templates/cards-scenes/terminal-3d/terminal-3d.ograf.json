@@ -1,0 +1,150 @@
+{
+  "$schema": "https://ograf.ebu.io/v1/specification/json-schemas/graphics/schema.json",
+  "id": "yoru.terminal-3d",
+  "version": "0.1.0",
+  "name": "三窗飞行终端 · Terminal flythrough",
+  "description": "镜头飞到一个个终端窗口前，命令逐字敲入，结果逐行亮起。默认 3 站用 8.5 秒，每增减一站把片段加长或缩短 3 秒，最多 6 站。命令只作文字展示。改编自 video-shotcraft 的 terminal-3d 镜头卡（Apache-2.0）。",
+  "author": {
+    "name": "Yoru"
+  },
+  "main": "graphic.mjs",
+  "supportsRealTime": true,
+  "supportsNonRealTime": true,
+  "stepCount": 1,
+  "actionDurations": [
+    {
+      "type": "playAction",
+      "duration": 8100
+    },
+    {
+      "type": "updateAction",
+      "duration": 0
+    },
+    {
+      "type": "stopAction",
+      "duration": 400
+    }
+  ],
+  "schema": {
+    "type": "object",
+    "gddPlayoutOptions": {
+      "client": {
+        "duration": 8500
+      }
+    },
+    "properties": {
+      "windows": {
+        "type": "string",
+        "gddType": "multi-line",
+        "title": "窗口内容",
+        "description": "一行一站，格式为 标题｜命令｜结果一｜结果二。结果前加 * 可强调该行。最多 6 站，每站最多 6 行结果。2 至 6 站建议片长依次为 5.5、8.5、11.5、14.5、17.5 秒。",
+        "default": "准备｜整理素材｜分镜  12 张｜节拍  120 BPM｜素材已就绪\n渲染｜逐镜渲染｜已完成  开场   8 镜｜已完成  正片  10 镜｜已完成  收尾   6 镜｜共 24 镜  1080p\n导出｜混音导出｜人声和音效已混合｜1080p  30 fps  编码完成｜草稿已导出"
+      },
+      "progressTotal": {
+        "type": "integer",
+        "title": "第二窗进度",
+        "description": "第二个窗口的进度条从 0 数到这里填的数，填 0 隐藏。",
+        "default": 24,
+        "minimum": 0,
+        "maximum": 999
+      },
+      "accentColor": {
+        "type": "string",
+        "gddType": "color-rrggbb",
+        "pattern": "^#[0-9a-f]{6}$",
+        "title": "强调色",
+        "description": "提示符、进度、完成标记和强调行。",
+        "default": "#c6f432"
+      },
+      "inkColor": {
+        "type": "string",
+        "gddType": "color-rrggbb",
+        "pattern": "^#[0-9a-f]{6}$",
+        "title": "文字颜色",
+        "description": "命令和结果的文字颜色。",
+        "default": "#f6f8f0"
+      },
+      "windowColor": {
+        "type": "string",
+        "gddType": "color-rrggbb",
+        "pattern": "^#[0-9a-f]{6}$",
+        "title": "窗口底色",
+        "description": "所有窗口的底色。",
+        "default": "#181b14"
+      },
+      "bgColor": {
+        "type": "string",
+        "gddType": "color-rrggbb",
+        "pattern": "^#[0-9a-f]{6}$",
+        "title": "背景颜色",
+        "description": "窗口后方的空间底色。",
+        "default": "#070806"
+      },
+      "commandSize": {
+        "type": "integer",
+        "title": "命令字号",
+        "description": "按 1080p 画面计算，过长时自动缩小。",
+        "default": 52,
+        "minimum": 32,
+        "maximum": 84
+      },
+      "smallScale": {
+        "type": "number",
+        "title": "小字倍率",
+        "description": "缩放标题栏和输出文字，行数多时自动适应窗口高度。",
+        "default": 1,
+        "minimum": 0.6,
+        "maximum": 2
+      },
+      "transparent": {
+        "type": "boolean",
+        "title": "透明背景",
+        "description": "勾上就去掉背景，只留文字和图形，可以叠在别的画面上。",
+        "default": false
+      },
+      "fontPick": {
+        "type": "string",
+        "gddType": "select",
+        "enum": [
+          "内置",
+          "微软雅黑",
+          "宋体",
+          "楷体",
+          "仿宋",
+          "黑体",
+          "等线",
+          "思源宋体"
+        ],
+        "gddOptions": {
+          "labels": {
+            "内置": "内置",
+            "微软雅黑": "微软雅黑",
+            "宋体": "宋体",
+            "楷体": "楷体",
+            "仿宋": "仿宋",
+            "黑体": "黑体",
+            "等线": "等线",
+            "思源宋体": "思源宋体"
+          }
+        },
+        "title": "字体预设",
+        "description": "中文和标题栏字体。命令与输出里的英文、数字保留等宽排版。",
+        "default": "内置"
+      },
+      "fontFamily": {
+        "type": "string",
+        "gddType": "single-line",
+        "title": "字体",
+        "description": "填字体名，比如 微软雅黑、楷体、思源宋体。留空用内置的思源黑体和 JetBrains Mono。要用的字体没装，把字体文件放进模板目录的 fonts 文件夹，填 fonts/文件名.ttf；直接填 C:\\Windows\\Fonts\\... 这种系统路径在达芬奇里不生效。",
+        "default": ""
+      }
+    }
+  },
+  "renderRequirements": [
+    {
+      "accessToPublicInternet": {
+        "ideal": false
+      }
+    }
+  ]
+}

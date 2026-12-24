@@ -1,8 +1,8 @@
 # 模板图鉴
 
-118 张卡，按用途分 7 类。点缩略图进入模板目录，里面的 `<模板名>.ograf.json` 就是要导入达芬奇的文件。想先看动起来的样子，见 [README 的动图](README.md#动起来看看)。
+119 张卡，按用途分 7 类。点缩略图进入模板目录，里面的 `<模板名>.ograf.json` 就是要导入达芬奇的文件。想先看动起来的样子，见 [README 的动图](README.md#动起来看看)。
 
-**目录：** [标题与版式](#titles) 11 · [文字动效](#type-moves) 22 · [数据与图表](#data) 14 · [列表与步骤](#lists) 4 · [界面与交互](#ui) 24 · [卡片与场景](#cards-scenes) 28 · [转场与光效](#transitions) 15
+**目录：** [标题与版式](#titles) 11 · [文字动效](#type-moves) 22 · [数据与图表](#data) 14 · [列表与步骤](#lists) 4 · [界面与交互](#ui) 24 · [卡片与场景](#cards-scenes) 29 · [转场与光效](#transitions) 15
 
 每张卡下面一行是：默认时长 · 检查器里能改的字段数。带「可换图」的卡有图片或标志字段，带「叠加层」的卡不画背景，要放在素材上面一轨用。
 
@@ -632,7 +632,7 @@
 
 <a id="cards-scenes"></a>
 
-## 卡片与场景 · 28 张
+## 卡片与场景 · 29 张
 
 轮播、发牌、照片墙、俯拍桌面和 3D 场景这类画面主体卡。
 
@@ -836,6 +836,15 @@
 <sub>一面陡斜的墙横着滑过固定镜头：1–8 张截图裁成统一屏宽拼成一堵斜墙，依次滑过，带速度重影、起始压暗揭亮、左缘景深雾和暗角。</sub><br>
 <sub>4.5 秒 · 9 个字段 · 可换图</sub>
 </td>
+<td id="terminal-3d" width="33%" valign="top">
+<a href="templates/cards-scenes/terminal-3d"><img src="previews/cards/terminal-3d.jpg" alt="三窗飞行终端"></a><br>
+<b>三窗飞行终端</b><br>
+<code>terminal-3d</code><br>
+<sub>镜头在终端窗口之间飞行。每到一站，命令逐字敲入，结果逐行亮起。默认 3 站，最多 6 站，每多一站把片段延长 3 秒。</sub><br>
+<sub>8.5 秒 · 11 个字段 · <a href="previews/showcase/terminal-3d.gif">看动图</a></sub>
+</td>
+</tr>
+<tr>
 <td id="wall-reveal-moves-bento" width="33%" valign="top">
 <a href="templates/cards-scenes/wall-reveal-moves-bento"><img src="previews/cards/wall-reveal-moves-bento.jpg" alt="便当格逐格点亮"></a><br>
 <b>便当格逐格点亮</b><br>
@@ -843,8 +852,6 @@
 <sub>暗场里一面便当格墙压暗待命，琥珀彗星流光逐格绕边框一圈，描边过半时格内图片 back-out 弹出、提亮；第一格点亮时标题跟着提亮，全部点亮后整面墙 1→1.04 缓推收住。</sub><br>
 <sub>5.0 秒 · 11 个字段 · 可换图</sub>
 </td>
-</tr>
-<tr>
 <td id="wall-reveal-moves-wireframe" width="33%" valign="top">
 <a href="templates/cards-scenes/wall-reveal-moves-wireframe"><img src="previews/cards/wall-reveal-moves-wireframe.jpg" alt="线框扫描显影"></a><br>
 <b>线框扫描显影</b><br>
