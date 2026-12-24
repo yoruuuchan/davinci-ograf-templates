@@ -15,14 +15,6 @@
 <td align="center" width="50%"><a href="CATALOG.md#chart-live-moves-dot-swarm"><img src="previews/showcase/chart-live-moves-dot-swarm.gif" width="420" alt="数据动画 · 点阵聚成数字（chart-live-moves-dot-swarm）"><br>点阵聚成数字</a></td>
 <td align="center" width="50%"><a href="CATALOG.md#collab-cursor-moves"><img src="previews/showcase/collab-cursor-moves.gif" width="420" alt="录屏标注 · 协作光标游走（collab-cursor-moves）"><br>协作光标游走</a></td>
 </tr>
-</table>
-
-点图看详情 · [按用途选](#分类浏览) · [新卡「三窗飞行终端」](#terminal-3d)
-
-<details>
-<summary>再看 6 张动图，含发牌、光效和转场</summary>
-
-<table>
 <tr>
 <td align="center" width="50%"><a href="CATALOG.md#marker-underline-title"><img src="previews/showcase/marker-underline-title.gif" width="420" alt="标题强调 · 马克笔下划线标题（marker-underline-title）"><br>马克笔下划线标题</a></td>
 <td align="center" width="50%"><a href="CATALOG.md#deck-deal-flyin"><img src="previews/showcase/deck-deal-flyin.gif" width="420" alt="照片墙 · 牌堆发卡满板（deck-deal-flyin）"><br>牌堆发卡满板</a></td>
@@ -35,13 +27,63 @@
 <td align="center" width="50%"><a href="CATALOG.md#print-texture-transitions"><img src="previews/showcase/print-texture-transitions.gif" width="420" alt="墨迹转场 · 墨渗揭示转场（print-texture-transitions）"><br>墨渗揭示转场</a></td>
 <td align="center" width="50%"><a href="CATALOG.md#transition-travel"><img src="previews/showcase/transition-travel.gif" width="420" alt="文字转场 · 字腔穿越转场（transition-travel）"><br>字腔穿越转场</a></td>
 </tr>
+<tr>
+<td align="center" width="50%"><a href="CATALOG.md#terminal-3d"><img src="previews/showcase/terminal-3d.gif" width="420" alt="三个终端窗口依次演示准备、渲染和导出（terminal-3d）"><br>三窗飞行终端</a></td>
+<td align="center" width="50%"><a href="CATALOG.md"><img src="previews/hero.jpg" width="420" alt="标题、相册、图表和流程图等九张模板的拼图"><br>看全部 119 张模板</a></td>
+</tr>
 </table>
 
-入门包里有上面这 10 张，还有[花括号拉幕](CATALOG.md#brace-expand)和[列表逐项入场](CATALOG.md#list-reveal)。
+点动图看对应的模板 · [按用途选](#不知道选哪张) · [三窗飞行终端的用法](#terminal-3d)
 
-动图由模板包离屏渲染。透明的地方垫了演示背景，剪片时能看到下方轨道的素材。图片位用的是库里其他模板的截图。
+## 分类浏览
 
-</details>
+点下面的拼图，去图鉴里看这一类的每张模板。每张图下方都标了英文名、默认时长和可改的字段数。
+
+[标题与版式](#标题与版式--11-张) · [文字动效](#文字动效--22-张) · [数据与图表](#数据与图表--14-张) · [列表与步骤](#列表与步骤--4-张) · [界面与交互](#界面与交互--24-张) · [卡片与场景](#卡片与场景--29-张) · [转场与光效](#转场与光效--15-张)
+
+### 标题与版式 · 11 张
+
+片头标题、套印字标、字里嵌画面，还有从大标题缩成小标签的动画。[看这 11 张的说明](CATALOG.md#titles)
+
+[![标题与版式](previews/categories/titles.jpg)](CATALOG.md#titles)
+
+### 文字动效 · 22 张
+
+文字可以逐词浮现、像打字机一样敲出来，也可以逐块装配、压入画面或跟着节奏填色。[看这 22 张的说明](CATALOG.md#type-moves)
+
+[![文字动效](previews/categories/type-moves.jpg)](CATALOG.md#type-moves)
+
+### 数据与图表 · 14 张
+
+仪表、折线、点阵数字、时间线和信息图。[看这 14 张的说明](CATALOG.md#data)
+
+[![数据与图表](previews/categories/data.jpg)](CATALOG.md#data)
+
+### 列表与步骤 · 4 张
+
+让菜单、步骤条和表格行依次出现。[看这 4 张的说明](CATALOG.md#lists)
+
+[![列表与步骤](previews/categories/lists.jpg)](CATALOG.md#lists)
+
+### 界面与交互 · 24 张
+
+给录屏叠加光标、取景框和扫描标注，或演示下拉菜单、胶囊按钮和滑块。[看这 24 张的说明](CATALOG.md#ui)
+
+[![界面与交互](previews/categories/ui.jpg)](CATALOG.md#ui)
+
+### 卡片与场景 · 29 张
+
+用轮播、发牌、照片墙、俯拍桌面或 3D 场景展示作品。[看这 29 张的说明](CATALOG.md#cards-scenes)
+
+[![卡片与场景](previews/categories/cards-scenes.jpg)](CATALOG.md#cards-scenes)
+
+### 转场与光效 · 15 张
+
+光轨、聚光、故障、溶解、印刷和空间转场。[看这 15 张的说明](CATALOG.md#transitions)
+
+[![转场与光效](previews/categories/transitions.jpg)](CATALOG.md#transitions)
+
+68 张缩略图取自达芬奇 21.1.1，其余 51 张缩略图和上面的动图由模板包离屏渲染。图片位用的是库里其他模板的截图。透明的地方垫了演示背景，剪片时能看到下方轨道的素材。
 
 <details>
 <summary>Quick start in English</summary>
@@ -60,7 +102,9 @@ Extract the archive to a permanent location. Keep each template's files together
 | [入门 ZIP][starter] | 55 MB | 7 类共 12 张 |
 | [单卡 ZIP][terminal] | 4.9 MB | 三窗飞行终端 |
 
-[v1.1.0][release] 新增的「三窗飞行终端」在全库和单卡包里，入门包仍是原来的 12 张。已有 v1.0.0 全库，补上[单卡包][terminal]就齐了，旧工程里的 118 张不用替换。
+入门包里有开头五排动图里的 10 张，另外两张是[花括号拉幕](CATALOG.md#brace-expand)和[列表逐项入场](CATALOG.md#list-reveal)。
+
+[v1.1.0][release] 新增的「三窗飞行终端」在全库和单卡包里。已有 v1.0.0 全库，补上[单卡包][terminal]就齐了，旧工程里的 118 张不用替换。
 
 <details>
 <summary>为什么全库更小？怎么解压 7z？</summary>
@@ -115,11 +159,9 @@ OGraf 是达芬奇 21 支持的一种图形格式。像导入视频一样，把�
 
 </details>
 
-<a id="不知道选哪张"></a>
+## 不知道选哪张
 
-## 分类浏览
-
-[图鉴](CATALOG.md)里每张图下方都写了英文名、默认时长和可改的字段数。想用「3D 环形画廊」，就搜 `carousel-3d.ograf.json`。
+按你想做的效果挑一张。比如「3D 环形画廊」在[图鉴](CATALOG.md)里的英文名是 `carousel-3d`，解压后搜 `carousel-3d.ograf.json` 就能找到它。
 
 <table>
 <thead><tr><th width="92">用途</th><th>可以先试</th></tr></thead>
@@ -134,57 +176,6 @@ OGraf 是达芬奇 21 支持的一种图形格式。像导入视频一样，把�
 <tr><td><a href="CATALOG.md#type-moves">文字</a></td><td><a href="CATALOG.md#typewriter-moves">打字机改口</a> · <a href="CATALOG.md#gradient-word-sweep">渐变扫光大字</a> · <a href="CATALOG.md#outline-word-fill">空心字点亮</a></td></tr>
 </tbody>
 </table>
-
-<details>
-<summary>展开 7 类模板的缩略图总览</summary>
-
-[![标题、相册、数据和流程图等九张模板的拼图](previews/hero.jpg)](CATALOG.md)
-
-### 标题与版式 · 11 张
-
-片头标题、套印字标、字里嵌画面，还有从大标题缩成小标签的动画。[看这 11 张的说明](CATALOG.md#titles)
-
-![标题与版式](previews/categories/titles.jpg)
-
-### 文字动效 · 22 张
-
-文字可以逐词浮现、像打字机一样敲出来，也可以逐块装配、压入画面或跟着节奏填色。[看这 22 张的说明](CATALOG.md#type-moves)
-
-![文字动效](previews/categories/type-moves.jpg)
-
-### 数据与图表 · 14 张
-
-仪表、折线、点阵数字、时间线和信息图。[看这 14 张的说明](CATALOG.md#data)
-
-![数据与图表](previews/categories/data.jpg)
-
-### 列表与步骤 · 4 张
-
-让菜单、步骤条和表格行依次出现。[看这 4 张的说明](CATALOG.md#lists)
-
-![列表与步骤](previews/categories/lists.jpg)
-
-### 界面与交互 · 24 张
-
-给录屏叠加光标、取景框和扫描标注，或演示下拉菜单、胶囊按钮和滑块。[看这 24 张的说明](CATALOG.md#ui)
-
-![界面与交互](previews/categories/ui.jpg)
-
-### 卡片与场景 · 29 张
-
-用轮播、发牌、照片墙、俯拍桌面或 3D 场景展示作品。[看这 29 张的说明](CATALOG.md#cards-scenes)
-
-![卡片与场景](previews/categories/cards-scenes.jpg)
-
-### 转场与光效 · 15 张
-
-光轨、聚光、故障、溶解、印刷和空间转场。[看这 15 张的说明](CATALOG.md#transitions)
-
-![转场与光效](previews/categories/transitions.jpg)
-
-68 张缩略图取自达芬奇 21.1.1，另外 51 张由模板包离屏渲染。图片位填了示例图，叠加层下方垫了演示背景。
-
-</details>
 
 ## 在达芬奇里改
 
@@ -225,7 +216,7 @@ OGraf 是达芬奇 21 支持的一种图形格式。像导入视频一样，把�
 
 ### v1.1.0 新增 · 三窗飞行终端
 
-[![镜头依次飞过准备、渲染和导出三个窗口](previews/showcase/terminal-3d.gif)](templates/cards-scenes/terminal-3d)
+[看动图](previews/showcase/terminal-3d.gif) · [打开模板目录](templates/cards-scenes/terminal-3d)
 
 [单独下载这张模板][terminal]，导入 `terminal-3d.ograf.json`。默认镜头依次飞过「准备」「渲染」「导出」三个窗口，共 8.5 秒。窗口里的命令只作文字展示。
 
