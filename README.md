@@ -6,30 +6,32 @@
 
 <a id="动起来看看"></a>
 
+<!-- GitHub's GIF player expects the image to be the only child of its link. -->
+
 <table>
 <tr>
-<td align="center" width="50%"><a href="CATALOG.md#paper-title-card"><img src="previews/showcase/paper-title-card.gif" width="420" alt="片头标题 · 纸面压印标题（paper-title-card）"><br>纸面压印标题</a></td>
-<td align="center" width="50%"><a href="CATALOG.md#carousel-3d"><img src="previews/showcase/carousel-3d.gif" width="420" alt="作品展示 · 3D 环形画廊（carousel-3d）"><br>3D 环形画廊</a></td>
+<td align="center" width="50%"><a href="CATALOG.md#paper-title-card"><img src="previews/showcase/paper-title-card.gif" width="100%" alt="片头标题 · 纸面压印标题（paper-title-card）"></a><br><a href="CATALOG.md#paper-title-card">纸面压印标题</a></td>
+<td align="center" width="50%"><a href="CATALOG.md#carousel-3d"><img src="previews/showcase/carousel-3d.gif" width="100%" alt="作品展示 · 3D 环形画廊（carousel-3d）"></a><br><a href="CATALOG.md#carousel-3d">3D 环形画廊</a></td>
 </tr>
 <tr>
-<td align="center" width="50%"><a href="CATALOG.md#chart-live-moves-dot-swarm"><img src="previews/showcase/chart-live-moves-dot-swarm.gif" width="420" alt="数据动画 · 点阵聚成数字（chart-live-moves-dot-swarm）"><br>点阵聚成数字</a></td>
-<td align="center" width="50%"><a href="CATALOG.md#collab-cursor-moves"><img src="previews/showcase/collab-cursor-moves.gif" width="420" alt="录屏标注 · 协作光标游走（collab-cursor-moves）"><br>协作光标游走</a></td>
+<td align="center" width="50%"><a href="CATALOG.md#chart-live-moves-dot-swarm"><img src="previews/showcase/chart-live-moves-dot-swarm.gif" width="100%" alt="数据动画 · 点阵聚成数字（chart-live-moves-dot-swarm）"></a><br><a href="CATALOG.md#chart-live-moves-dot-swarm">点阵聚成数字</a></td>
+<td align="center" width="50%"><a href="CATALOG.md#collab-cursor-moves"><img src="previews/showcase/collab-cursor-moves.gif" width="100%" alt="录屏标注 · 协作光标游走（collab-cursor-moves）"></a><br><a href="CATALOG.md#collab-cursor-moves">协作光标游走</a></td>
 </tr>
 <tr>
-<td align="center" width="50%"><a href="CATALOG.md#marker-underline-title"><img src="previews/showcase/marker-underline-title.gif" width="420" alt="标题强调 · 马克笔下划线标题（marker-underline-title）"><br>马克笔下划线标题</a></td>
-<td align="center" width="50%"><a href="CATALOG.md#deck-deal-flyin"><img src="previews/showcase/deck-deal-flyin.gif" width="420" alt="照片墙 · 牌堆发卡满板（deck-deal-flyin）"><br>牌堆发卡满板</a></td>
+<td align="center" width="50%"><a href="CATALOG.md#marker-underline-title"><img src="previews/showcase/marker-underline-title.gif" width="100%" alt="标题强调 · 马克笔下划线标题（marker-underline-title）"></a><br><a href="CATALOG.md#marker-underline-title">马克笔下划线标题</a></td>
+<td align="center" width="50%"><a href="CATALOG.md#deck-deal-flyin"><img src="previews/showcase/deck-deal-flyin.gif" width="100%" alt="照片墙 · 牌堆发卡满板（deck-deal-flyin）"></a><br><a href="CATALOG.md#deck-deal-flyin">牌堆发卡满板</a></td>
 </tr>
 <tr>
-<td align="center" width="50%"><a href="CATALOG.md#glow-flyline-moves-orb-flyline-relay"><img src="previews/showcase/glow-flyline-moves-orb-flyline-relay.gif" width="420" alt="步骤演示 · 光斑飞线接力（glow-flyline-moves-orb-flyline-relay）"><br>光斑飞线接力</a></td>
-<td align="center" width="50%"><a href="CATALOG.md#fui-hud-moves"><img src="previews/showcase/fui-hud-moves.gif" width="420" alt="界面叠加 · 取景框咬合（fui-hud-moves）"><br>取景框咬合</a></td>
+<td align="center" width="50%"><a href="CATALOG.md#glow-flyline-moves-orb-flyline-relay"><img src="previews/showcase/glow-flyline-moves-orb-flyline-relay.gif" width="100%" alt="步骤演示 · 光斑飞线接力（glow-flyline-moves-orb-flyline-relay）"></a><br><a href="CATALOG.md#glow-flyline-moves-orb-flyline-relay">光斑飞线接力</a></td>
+<td align="center" width="50%"><a href="CATALOG.md#fui-hud-moves"><img src="previews/showcase/fui-hud-moves.gif" width="100%" alt="界面叠加 · 取景框咬合（fui-hud-moves）"></a><br><a href="CATALOG.md#fui-hud-moves">取景框咬合</a></td>
 </tr>
 <tr>
-<td align="center" width="50%"><a href="CATALOG.md#print-texture-transitions"><img src="previews/showcase/print-texture-transitions.gif" width="420" alt="墨迹转场 · 墨渗揭示转场（print-texture-transitions）"><br>墨渗揭示转场</a></td>
-<td align="center" width="50%"><a href="CATALOG.md#transition-travel"><img src="previews/showcase/transition-travel.gif" width="420" alt="文字转场 · 字腔穿越转场（transition-travel）"><br>字腔穿越转场</a></td>
+<td align="center" width="50%"><a href="CATALOG.md#print-texture-transitions"><img src="previews/showcase/print-texture-transitions.gif" width="100%" alt="墨迹转场 · 墨渗揭示转场（print-texture-transitions）"></a><br><a href="CATALOG.md#print-texture-transitions">墨渗揭示转场</a></td>
+<td align="center" width="50%"><a href="CATALOG.md#transition-travel"><img src="previews/showcase/transition-travel.gif" width="100%" alt="文字转场 · 字腔穿越转场（transition-travel）"></a><br><a href="CATALOG.md#transition-travel">字腔穿越转场</a></td>
 </tr>
 <tr>
-<td align="center" width="50%"><a href="CATALOG.md#terminal-3d"><img src="previews/showcase/terminal-3d.gif" width="420" alt="三个终端窗口依次演示准备、渲染和导出（terminal-3d）"><br>三窗飞行终端</a></td>
-<td align="center" width="50%"><a href="CATALOG.md"><img src="previews/hero.jpg" width="420" alt="标题、相册、图表和流程图等九张模板的拼图"><br>看全部 119 张模板</a></td>
+<td align="center" width="50%"><a href="CATALOG.md#terminal-3d"><img src="previews/showcase/terminal-3d.gif" width="100%" alt="三个终端窗口依次演示准备、渲染和导出（terminal-3d）"></a><br><a href="CATALOG.md#terminal-3d">三窗飞行终端</a></td>
+<td align="center" width="50%"><a href="CATALOG.md"><img src="previews/hero.jpg" width="100%" alt="标题、相册、图表和流程图等九张模板的拼图"></a><br><a href="CATALOG.md">看全部 119 张模板</a></td>
 </tr>
 </table>
 
